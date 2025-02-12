@@ -3,6 +3,8 @@
 * 1.2. Juurdepääsuõigused: kasutajatel peavad olema selgelt määratletud õigused dokumendile juurdepääsuks ja selle muutmiseks (lugemiseks, muutmiseks, kommenteerimiseks, kustutamiseks). Õigused peaksid olema piiratud olenevalt rollidest ja õigustest. 
 * 1.3. Läbivaatamise ajalugu: kõiki dokumendi muudatusi tuleks jälgida, salvestades kasutaja ID, muudatuse kuupäeva ja kellaaja ning muudatuse tüübi (lisa, redigeeri, kustuta).
 
+
+
 2. Toimingute logimine dokumendiga:
 * 2.1. Kõikide toimingute registreerimine: Kõik dokumendiga tehtavad toimingud (avamine, redigeerimine, salvestamine, saatmine, allalaadimine, printimine jne) tuleb registreerida päevikusse. Iga sündmus peab sisaldama teavet kasutaja, aja ja toimingu tüübi kohta. 
 * 2.2. Versiooni jälgimine: iga dokumendi muutmise tulemuseks peaks olema uue versiooni loomine, mis salvestab muudatused ja sisaldab teavet selle kohta, kes ja millal muudatused tegi. 
