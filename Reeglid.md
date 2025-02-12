@@ -3,7 +3,7 @@
 ![image](https://github.com/user-attachments/assets/e144fff6-38eb-40ee-9e48-12e4113f8fe1)
 
 **1. Hoidla struktuur ja korraldus:**
-* 1.1. Kausta- ja failihierarhia: hoidla peaks sisaldama selget kaustastruktuuri, et dokumentatsioon oleks hõlpsasti juurdepääsetav ja organiseeritud. Näiteks:
+* 1.1. [Kausta- ja failihierarhia](https://et.wikipedia.org/wiki/Failis%C3%BCsteem): hoidla peaks sisaldama selget kaustastruktuuri, et dokumentatsioon oleks hõlpsasti juurdepääsetav ja organiseeritud. Näiteks:
 
 ***
 1. /docs – dokumentatsiooni põhikaust.
@@ -17,7 +17,7 @@
 * 1.2. README.md kasutamine: iga projekt või alamkataloog peaks sisaldama faili README.md, mis kirjeldab lühidalt hoidla sisu, sealhulgas projekti eesmärki, selle põhifunktsioone, nõudeid ja linke dokumentatsioonile.
 
 **2. Dokumentatsiooni koostamine:**
-* 2.1. Kasutage Markdowni: kõik projektiga seotud dokumendid peaksid olema Markdowni (.md) vormingus, et tagada ühilduvus GitHubiga ja tagada dokumentatsiooni loetavus nii lähtekoodis kui ka veebiliideses.
+* 2.1. Kasutage [Markdowni](https://et.wikipedia.org/wiki/Markdown): kõik projektiga seotud dokumendid peaksid olema Markdowni (.md) vormingus, et tagada ühilduvus GitHubiga ja tagada dokumentatsiooni loetavus nii lähtekoodis kui ka veebiliideses.
 
 * 2.2. Allahindluse vormindamise standardid:
 
