@@ -2,6 +2,6 @@
 ## Peamised kategooriad
 
 - [Reeglid](https://github.com/icy-s/test1/wiki/Reeglid)
-- [Deploy](https://github.com/icy-s/test1/wiki/Deploy)
+- [Töövood](https://github.com/icy-s/test1/wiki/Töövood)
 - [Statistika](https://github.com/icy-s/test1/wiki/Statistika)
 - [Turvalisus](https://github.com/icy-s/test1/wiki/Turvalisus)
