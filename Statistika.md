@@ -1,5 +1,7 @@
 # Kuidas jälgida dokumentide kasutamist?
 
+![](https://f10.pmo.ee/UHPYKcUfx0vg-Gy8e_qWLBNvtKI=/685x0/filters:format(webp)/nginx/o/2020/02/04/12914873t1h01eb.jpg)
+
 
 1. [Kasutaja autentimine ja autoriseerimine](https://eopearhiiv.edu.ee/e-kursused/eucip/haldus/244_identifitseerimine_ja_autentimine.html)
 * 1.1. Kasutaja tuvastamine: kõik dokumendiga suhtlevad kasutajad peavad olema autentimissüsteemide kaudu turvaliselt tuvastatud (nt sisselogimine ja parool, kahefaktoriline autentimine või biomeetrilised andmed). 
