@@ -1,4 +1,4 @@
-1.[Kasutaja autentimine ja autoriseerimine](https://eopearhiiv.edu.ee/e-kursused/eucip/haldus/244_identifitseerimine_ja_autentimine.html)
+1. [Kasutaja autentimine ja autoriseerimine](https://eopearhiiv.edu.ee/e-kursused/eucip/haldus/244_identifitseerimine_ja_autentimine.html)
 * 1.1. Kasutaja tuvastamine: kõik dokumendiga suhtlevad kasutajad peavad olema autentimissüsteemide kaudu turvaliselt tuvastatud (nt sisselogimine ja parool, kahefaktoriline autentimine või biomeetrilised andmed). 
 * 1.2. Juurdepääsuõigused: kasutajatel peavad olema selgelt määratletud õigused dokumendile juurdepääsuks ja selle muutmiseks (lugemiseks, muutmiseks, kommenteerimiseks, kustutamiseks). Õigused peaksid olema piiratud olenevalt rollidest ja õigustest. 
 * 1.3. Läbivaatamise ajalugu: kõiki dokumendi muudatusi tuleks jälgida, salvestades kasutaja ID, muudatuse kuupäeva ja kellaaja ning muudatuse tüübi (lisa, redigeeri, kustuta).
