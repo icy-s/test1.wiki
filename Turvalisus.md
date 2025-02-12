@@ -1,6 +1,6 @@
 # Digiallkirjastamine ja ligipääsude haldamine.
 
-1. Digitaalallkiri:
+-1. Digitaalallkiri:
 -1.1. Kasutaja autentimine: Süsteem peab andma võimaluse kasutada infosüsteemis kasutajate autentimiseks digitaalallkirja.
 -1.2. Allkirja loomine ja kinnitamine: kasutajad peavad saama luua dokumentidele ja andmetele digiallkirja ning süsteem peab olema võimeline kontrollima allkirjastatud andmete autentsust avaliku võtme abil.
 -1.3. Privaatvõtme turvalisus: digitaalallkirja loomiseks kasutatav privaatvõti peab olema kaitstud volitamata juurdepääsu eest, kasutades kaasaegseid krüptotehnikaid (nt turvaseadmetes salvestamine või HSM-i kasutamine).
